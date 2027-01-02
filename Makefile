@@ -6,11 +6,11 @@ ZIZMOR_ARGS ?= --offline
 # renovate: datasource=pypi depName=zizmor
 ZIZMOR_VERSION := 1.33.1
 # renovate: datasource=pypi depName=schemathesis
-SCHEMATHESIS_VERSION := 4.34.2
+SCHEMATHESIS_VERSION := 4.36.4
 # renovate: datasource=github-releases depName=gitleaks/gitleaks extractVersion=^v(?<version>.*)$
 GITLEAKS_VERSION := 8.30.1
 # renovate: datasource=github-releases depName=google/osv-scanner extractVersion=^v(?<version>.*)$
-OSV_SCANNER_VERSION := 2.7.1
+OSV_SCANNER_VERSION := 2.8.0
 
 .PHONY: setup up down dev dev-node build db-push test lint fix fmt typecheck deadcode dupes slop policy verify check audit workflows dast template-debt licenses security openapi spec-diff
 
